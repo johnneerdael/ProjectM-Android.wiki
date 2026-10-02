@@ -1,11 +1,9 @@
-# ProjectM TV technical wiki
+# Documentation has moved
 
-ProjectM TV visualizes music played by another app on Android TV using projectM and MilkDrop presets.
+The maintained [ProjectM TV user guide](https://johnneerdael.github.io/ProjectM-TV/) is now on GitHub Pages, using the same documentation layout as Milkbeat.
 
-For installation, remote controls and settings, see the [README](https://github.com/johnneerdael/ProjectM-TV#readme). Download signed production builds from [Releases](https://github.com/johnneerdael/ProjectM-TV/releases).
+- [Install and get started](https://johnneerdael.github.io/ProjectM-TV/getting-started/)
+- [Settings reference](https://johnneerdael.github.io/ProjectM-TV/settings/)
+- [How Dance is measured](https://johnneerdael.github.io/ProjectM-TV/dance-measurement/)
 
-## Preset measurement
-
-The [Dance collection](Dance-collection) page explains the controlled bass experiments, screen-response measurements, automatic ranking, cache identities and limitations.
-
-The measurements select a collection of existing presets; they do not alter the original MilkDrop preset files. All remains the default music category.
+Earlier wiki revisions remain in this repository history.
